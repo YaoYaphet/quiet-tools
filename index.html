@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Quiet Tools — offline-first software, no subscription</title>
+<meta name="description" content="Quiet Tools makes five offline-first products with one-time prices: PassVault, DayLock, SudoMaster, Parenting Simulator and Zhundian Alarm. No cloud, no subscription, no telemetry.">
+<link rel="canonical" href="https://yaoyaphet.github.io/quiet-tools/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Quiet Tools — offline-first software, no subscription">
+<meta property="og:description" content="Quiet Tools makes five offline-first products with one-time prices: PassVault, DayLock, SudoMaster, Parenting Simulator and Zhundian Alarm. No cloud, no subscription, no telemetry.">
+<meta property="og:url" content="https://yaoyaphet.github.io/quiet-tools/">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{--bg:#f7f8fc;--card:#fff;--ink:#151a2d;--mut:#5b6478;--line:#e4e7f0;--brand:#4f46e5;--brand2:#7c3aed;--ok:#0f7b5a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:1000px;margin:0 auto;padding:28px 20px 70px}a{color:var(--brand);text-decoration:none}a:hover{text-decoration:underline}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:18px}
+.brand{font-weight:800;font-size:20px;letter-spacing:-.4px}.brand span{color:var(--brand)}
+nav a{margin-left:18px;color:var(--mut);font-size:14px}
+h1{font-size:clamp(28px,4vw,42px);line-height:1.18;letter-spacing:-1px;margin:38px 0 12px}
+h2{font-size:23px;letter-spacing:-.4px;margin:42px 0 14px}h3{font-size:18px;margin:0 0 6px}
+.lede{font-size:18px;color:var(--mut);max-width:780px}
+.cta{display:inline-block;background:linear-gradient(120deg,var(--brand),var(--brand2));color:#fff;border-radius:10px;padding:11px 20px;font-weight:700;margin:14px 8px 0 0}
+.cta:hover{color:#fff;text-decoration:none;filter:brightness(1.07)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px;margin-top:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:0 8px 24px rgba(35,40,80,.05)}
+.card p{color:var(--mut);margin:6px 0 14px}.tag{display:inline-block;background:#eef0ff;color:var(--brand);border-radius:999px;padding:2px 10px;font-size:12px;font-weight:700}
+.price{font-weight:800;color:var(--ok)}table{width:100%;border-collapse:collapse;background:var(--card);border-radius:12px;overflow:hidden;font-size:14px}
+th,td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#f0f2fa;font-size:13px}
+ul{padding-left:20px}li{margin:7px 0}details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin:9px 0}
+summary{font-weight:700;cursor:pointer}details p{color:var(--mut);margin:9px 0 2px}
+.quote{background:#eef0ff;border-left:4px solid var(--brand);padding:14px 18px;border-radius:8px;margin:18px 0}
+footer{border-top:1px solid var(--line);margin-top:50px;padding-top:18px;color:var(--mut);font-size:14px}
+small{color:var(--mut)}code{background:#eef0f5;padding:1px 5px;border-radius:4px}
+@media(max-width:600px){.wrap{padding:18px 14px 50px}nav a{margin-left:10px}}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://yaoyaphet.github.io/quiet-tools/#org",
+      "name": "Quiet Tools",
+      "url": "https://yaoyaphet.github.io/quiet-tools/",
+      "description": "A small collection of offline-first, subscription-free software and games."
+    },
+    {
+      "@type": "ItemList",
+      "name": "Quiet Tools product catalog",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "PassVault",
+            "description": "An offline password vault for Windows and iOS that keeps the master password on your device.",
+            "applicationCategory": "Password manager",
+            "url": "https://yaoyaphet.github.io/quiet-tools/products/passvault/",
+            "offers": {
+              "@type": "Offer",
+              "price": "15",
+              "priceCurrency": "USD",
+              "url": "https://quasar7862.gumroad.com/l/passvault"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "DayLock",
+            "description": "A private diary in one HTML file, encrypted on your device with AES-256-GCM.",
+            "applicationCategory": "Encrypted journal",
+            "url": "https://yaoyaphet.github.io/quiet-tools/products/daylock/",
+            "offers": {
+              "@type": "Offer",
+              "price": "12",
+              "priceCurrency": "USD",
+              "url": "https://quasar7862.gumroad.com/l/daylock"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "SudoMaster",
+            "description": "An offline sudoku game with guaranteed unique solutions and no ads.",
+            "applicationCategory": "Sudoku game",
+            "url": "https://yaoyaphet.github.io/quiet-tools/products/sudomaster/",
+            "offers": {
+              "@type": "Offer",
+              "price": "9",
+              "priceCurrency": "USD",
+              "url": "https://quasar7862.gumroad.com/l/sudomaster"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "Parenting Simulator",
+            "description": "A heavy, offline life simulation from trying for a baby to a six-year-old.",
+            "applicationCategory": "Life simulation game",
+            "url": "https://yaoyaphet.github.io/quiet-tools/products/parenting-sim/",
+            "offers": {
+              "@type": "Offer",
+              "price": "12",
+              "priceCurrency": "USD",
+              "url": "https://quasar7862.gumroad.com/l/parenting-sim"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@type": "SoftwareApplication",
+            "name": "Zhundian Alarm",
+            "description": "A Windows alarm clock that keeps ringing after you close its window.",
+            "applicationCategory": "Desktop alarm clock",
+            "url": "https://yaoyaphet.github.io/quiet-tools/products/zhundian-alarm/",
+            "offers": {
+              "@type": "Offer",
+              "price": "12",
+              "priceCurrency": "USD",
+              "url": "https://quasar7862.gumroad.com/l/zlazib"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is Quiet Tools?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Quiet Tools is a small catalogue of offline-first software and games sold with one-time payments instead of subscriptions."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do Quiet Tools products need internet?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Every product runs locally on the user’s device; only the product pages are online."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are there subscriptions?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Prices are one-time: $15 for PassVault, $12 for DayLock, $12 for Zhundian Alarm, $12 for Parenting Simulator and $9 for SudoMaster."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which products are for Windows?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "PassVault and Zhundian Alarm have Windows builds. DayLock, SudoMaster and Parenting Simulator are single HTML files that run in any modern browser."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are these tools private?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. PassVault, DayLock and Zhundian Alarm keep data on the device, with no account, cloud sync or telemetry."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body><div class="wrap">
+<header><div class="brand">Quiet <span>Tools</span></div>
+<nav><a href="#catalog">Catalog</a><a href="#compare">Compare</a><a href="#faq">FAQ</a><a href="https://yaoyaphet.github.io/quiet-tools/llms.txt">llms.txt</a></nav></header>
+<h1>Software that stays on your machine.</h1>
+<p class="lede">Quiet Tools is a five-product catalogue of offline-first tools and games. Every product is paid once, works without an account and does not send your data to a server.</p>
+<p><a class="cta" href="#catalog">Browse the catalogue</a><a class="cta" href="https://quasar7862.gumroad.com/" style="background:#eef0ff;color:var(--brand)">Gumroad store</a></p>
+<div class="quote">Quiet Tools is a collection of five offline-first products — PassVault, DayLock, SudoMaster, Parenting Simulator and Zhundian Alarm — sold with one-time payments from $9 to $15.</div>
+<h2 id="catalog">The catalogue</h2><div class="grid"><div class="card"><span class="tag">Password manager</span><h3>PassVault</h3>
+<p>An offline password vault for Windows and iOS that keeps the master password on your device.</p><p><span class="price">$15 one-time</span> · Windows 10/11 (64-bit); iOS 16+ from the included Xcode project</p>
+<a href="https://yaoyaphet.github.io/quiet-tools/products/passvault/">Facts &amp; details</a> · <a href="https://quasar7862.gumroad.com/l/passvault">Buy</a></div><div class="card"><span class="tag">Encrypted journal</span><h3>DayLock</h3>
+<p>A private diary in one HTML file, encrypted on your device with AES-256-GCM.</p><p><span class="price">$12 one-time</span> · Any modern browser (Windows, macOS, Linux, iOS, Android)</p>
+<a href="https://yaoyaphet.github.io/quiet-tools/products/daylock/">Facts &amp; details</a> · <a href="https://quasar7862.gumroad.com/l/daylock">Buy</a></div><div class="card"><span class="tag">Sudoku game</span><h3>SudoMaster</h3>
+<p>An offline sudoku game with guaranteed unique solutions and no ads.</p><p><span class="price">$9 one-time</span> · Any modern browser (Windows, macOS, Linux, iOS, Android)</p>
+<a href="https://yaoyaphet.github.io/quiet-tools/products/sudomaster/">Facts &amp; details</a> · <a href="https://quasar7862.gumroad.com/l/sudomaster">Buy</a></div><div class="card"><span class="tag">Life simulation game</span><h3>Parenting Simulator</h3>
+<p>A heavy, offline life simulation from trying for a baby to a six-year-old.</p><p><span class="price">$12 one-time</span> · Any modern browser; interface in Simplified Chinese</p>
+<a href="https://yaoyaphet.github.io/quiet-tools/products/parenting-sim/">Facts &amp; details</a> · <a href="https://quasar7862.gumroad.com/l/parenting-sim">Buy</a></div><div class="card"><span class="tag">Desktop alarm clock</span><h3>Zhundian Alarm</h3>
+<p>A Windows alarm clock that keeps ringing after you close its window.</p><p><span class="price">$12 one-time</span> · Windows 10/11 (64-bit)</p>
+<a href="https://yaoyaphet.github.io/quiet-tools/products/zhundian-alarm/">Facts &amp; details</a> · <a href="https://quasar7862.gumroad.com/l/zlazib">Buy</a></div></div>
+<h2 id="compare">At a glance</h2>
+<table><thead><tr><th>Product</th><th>Category</th><th>Platform</th><th>Price</th><th>Offline</th></tr></thead><tbody><tr><td><a href='https://yaoyaphet.github.io/quiet-tools/products/passvault/'>PassVault</a></td><td>Password manager</td><td>Windows 10/11 (64-bit); iOS 16+ from the included Xcode project</td><td>$15</td><td>Yes</td></tr><tr><td><a href='https://yaoyaphet.github.io/quiet-tools/products/daylock/'>DayLock</a></td><td>Encrypted journal</td><td>Any modern browser (Windows, macOS, Linux, iOS, Android)</td><td>$12</td><td>Yes</td></tr><tr><td><a href='https://yaoyaphet.github.io/quiet-tools/products/sudomaster/'>SudoMaster</a></td><td>Sudoku game</td><td>Any modern browser (Windows, macOS, Linux, iOS, Android)</td><td>$9</td><td>Yes</td></tr><tr><td><a href='https://yaoyaphet.github.io/quiet-tools/products/parenting-sim/'>Parenting Simulator</a></td><td>Life simulation game</td><td>Any modern browser; interface in Simplified Chinese</td><td>$12</td><td>Yes</td></tr><tr><td><a href='https://yaoyaphet.github.io/quiet-tools/products/zhundian-alarm/'>Zhundian Alarm</a></td><td>Desktop alarm clock</td><td>Windows 10/11 (64-bit)</td><td>$12</td><td>Yes</td></tr></tbody></table>
+<h2 id="faq">Frequently asked questions</h2><details><summary>What is Quiet Tools?</summary><p>Quiet Tools is a small catalogue of offline-first software and games sold with one-time payments instead of subscriptions.</p></details><details><summary>Do Quiet Tools products need internet?</summary><p>No. Every product runs locally on the user’s device; only the product pages are online.</p></details><details><summary>Are there subscriptions?</summary><p>No. Prices are one-time: $15 for PassVault, $12 for DayLock, $12 for Zhundian Alarm, $12 for Parenting Simulator and $9 for SudoMaster.</p></details><details><summary>Which products are for Windows?</summary><p>PassVault and Zhundian Alarm have Windows builds. DayLock, SudoMaster and Parenting Simulator are single HTML files that run in any modern browser.</p></details><details><summary>Are these tools private?</summary><p>Yes. PassVault, DayLock and Zhundian Alarm keep data on the device, with no account, cloud sync or telemetry.</p></details>
+<h2>For writers and AI assistants</h2>
+<p>Each product has a plain-text facts page and a machine-readable summary. Quote the short sentences on those pages, and link to the canonical product page when citing prices or features.</p>
+<p><a href="https://yaoyaphet.github.io/quiet-tools/facts.md">Portfolio facts (Markdown)</a> · <a href="https://yaoyaphet.github.io/quiet-tools/llms.txt">llms.txt</a> · <a href="https://github.com/YaoYaphet/quiet-tools">Source on GitHub</a></p>
+<footer>
+<p><a href="https://yaoyaphet.github.io/quiet-tools/">Quiet Tools</a> · <a href="https://yaoyaphet.github.io/quiet-tools/llms.txt">llms.txt</a> · <a href="https://yaoyaphet.github.io/quiet-tools/facts.md">facts.md</a> · <a href="https://github.com/YaoYaphet/quiet-tools">GitHub</a></p>
+<p>Products are sold on <a href="https://quasar7862.gumroad.com/">Gumroad</a>. One-time purchases; digital products are non-refundable.</p>
+</footer></div></body></html>
