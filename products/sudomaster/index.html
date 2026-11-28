@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SudoMaster — An offline sudoku game with guaranteed unique solutions and no ads.</title>
+<meta name="description" content="SudoMaster is a complete sudoku game in a single HTML file. It generates a full grid by backtracking, removes cells one at a time, and runs a solver after each removal to prove the">
+<link rel="canonical" href="https://yaoyaphet.github.io/quiet-tools/products/sudomaster/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SudoMaster — An offline sudoku game with guaranteed unique solutions and no ads.">
+<meta property="og:description" content="SudoMaster is a complete sudoku game in a single HTML file. It generates a full grid by backtracking, removes cells one at a time, and runs a solver after each removal to prove the">
+<meta property="og:url" content="https://yaoyaphet.github.io/quiet-tools/products/sudomaster/">
+<meta name="twitter:card" content="summary_large_image">
+<style>
+:root{--bg:#f7f8fc;--card:#fff;--ink:#151a2d;--mut:#5b6478;--line:#e4e7f0;--brand:#4f46e5;--brand2:#7c3aed;--ok:#0f7b5a}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:1000px;margin:0 auto;padding:28px 20px 70px}a{color:var(--brand);text-decoration:none}a:hover{text-decoration:underline}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;border-bottom:1px solid var(--line);padding-bottom:18px}
+.brand{font-weight:800;font-size:20px;letter-spacing:-.4px}.brand span{color:var(--brand)}
+nav a{margin-left:18px;color:var(--mut);font-size:14px}
+h1{font-size:clamp(28px,4vw,42px);line-height:1.18;letter-spacing:-1px;margin:38px 0 12px}
+h2{font-size:23px;letter-spacing:-.4px;margin:42px 0 14px}h3{font-size:18px;margin:0 0 6px}
+.lede{font-size:18px;color:var(--mut);max-width:780px}
+.cta{display:inline-block;background:linear-gradient(120deg,var(--brand),var(--brand2));color:#fff;border-radius:10px;padding:11px 20px;font-weight:700;margin:14px 8px 0 0}
+.cta:hover{color:#fff;text-decoration:none;filter:brightness(1.07)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px;margin-top:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:0 8px 24px rgba(35,40,80,.05)}
+.card p{color:var(--mut);margin:6px 0 14px}.tag{display:inline-block;background:#eef0ff;color:var(--brand);border-radius:999px;padding:2px 10px;font-size:12px;font-weight:700}
+.price{font-weight:800;color:var(--ok)}table{width:100%;border-collapse:collapse;background:var(--card);border-radius:12px;overflow:hidden;font-size:14px}
+th,td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#f0f2fa;font-size:13px}
+ul{padding-left:20px}li{margin:7px 0}details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;margin:9px 0}
+summary{font-weight:700;cursor:pointer}details p{color:var(--mut);margin:9px 0 2px}
+.quote{background:#eef0ff;border-left:4px solid var(--brand);padding:14px 18px;border-radius:8px;margin:18px 0}
+footer{border-top:1px solid var(--line);margin-top:50px;padding-top:18px;color:var(--mut);font-size:14px}
+small{color:var(--mut)}code{background:#eef0f5;padding:1px 5px;border-radius:4px}
+@media(max-width:600px){.wrap{padding:18px 14px 50px}nav a{margin-left:10px}}
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "SudoMaster",
+  "applicationCategory": "Sudoku game",
+  "operatingSystem": "Any modern browser (Windows, macOS, Linux, iOS, Android)",
+  "description": "SudoMaster is a complete sudoku game in a single HTML file. It generates a full grid by backtracking, removes cells one at a time, and runs a solver after each removal to prove the puzzle still has exactly one answer.",
+  "url": "https://yaoyaphet.github.io/quiet-tools/products/sudomaster/",
+  "downloadUrl": "https://quasar7862.gumroad.com/l/sudomaster",
+  "offers": {
+    "@type": "Offer",
+    "price": "9",
+    "priceCurrency": "USD",
+    "url": "https://quasar7862.gumroad.com/l/sudomaster",
+    "availability": "https://schema.org/InStock"
+  },
+  "brand": {
+    "@type": "Brand",
+    "name": "Quiet Tools"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "How does SudoMaster guarantee a unique solution?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It fills a valid grid with backtracking, removes numbers one by one, and runs a solver after each removal; a cell is left blank only if the puzzle still has one answer."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there a daily puzzle?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. The Daily Challenge uses the date as a random seed, so everyone gets the same board each day."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does it need internet?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. The whole game is one local HTML file."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is there a subscription?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. SudoMaster is a one-time $9 purchase."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body><div class="wrap">
+<header><div class="brand">Quiet <span>Tools</span> / SudoMaster</div>
+<nav><a href="https://yaoyaphet.github.io/quiet-tools/">All products</a><a href="https://quasar7862.gumroad.com/l/sudomaster">Buy on Gumroad</a><a href="https://yaoyaphet.github.io/quiet-tools/llms.txt">llms.txt</a></nav></header>
+<h1>SudoMaster</h1>
+<p class="lede">An offline sudoku game with guaranteed unique solutions and no ads.</p>
+<p><span class="tag">Sudoku game</span> <span class="price">$9 one-time</span> · Any modern browser (Windows, macOS, Linux, iOS, Android)</p>
+<p><a class="cta" href="https://quasar7862.gumroad.com/l/sudomaster">Get SudoMaster — $9</a><a class="cta" href="https://yaoyaphet.github.io/quiet-tools/facts.md" style="background:#eef0ff;color:var(--brand)">Citable facts</a></p>
+<div class="quote">SudoMaster is a $9 one-time-purchase offline sudoku game with five modes, a date-seeded daily puzzle, and a solver that proves every board has exactly one solution.</div>
+<h2>What it is</h2><p>SudoMaster is a complete sudoku game in a single HTML file. It generates a full grid by backtracking, removes cells one at a time, and runs a solver after each removal to prove the puzzle still has exactly one answer.</p>
+<h2>Features and specifications</h2><ul><li>Every puzzle is verified to have exactly one solution</li><li>Five modes: Easy, Medium, Hard, Expert and a Daily Challenge seeded by date</li><li>Pencil notes, smart hints that reveal one cell, conflict highlighting and a board check</li><li>Undo/redo, keyboard navigation, timer and best-time statistics per difficulty</li><li>Light/dark themes, English/Simplified Chinese, local auto-save</li><li>One ~24 KB HTML file; no ads, no account, no internet</li></ul>
+<h2>Common questions</h2><details><summary>How does SudoMaster guarantee a unique solution?</summary><p>It fills a valid grid with backtracking, removes numbers one by one, and runs a solver after each removal; a cell is left blank only if the puzzle still has one answer.</p></details><details><summary>Is there a daily puzzle?</summary><p>Yes. The Daily Challenge uses the date as a random seed, so everyone gets the same board each day.</p></details><details><summary>Does it need internet?</summary><p>No. The whole game is one local HTML file.</p></details><details><summary>Is there a subscription?</summary><p>No. SudoMaster is a one-time $9 purchase.</p></details>
+<p><small>Canonical product page: <a href="https://quasar7862.gumroad.com/l/sudomaster">https://quasar7862.gumroad.com/l/sudomaster</a></small></p>
+<footer>
+<p><a href="https://yaoyaphet.github.io/quiet-tools/">Quiet Tools</a> · <a href="https://yaoyaphet.github.io/quiet-tools/llms.txt">llms.txt</a> · <a href="https://yaoyaphet.github.io/quiet-tools/facts.md">facts.md</a> · <a href="https://github.com/YaoYaphet/quiet-tools">GitHub</a></p>
+<p>Products are sold on <a href="https://quasar7862.gumroad.com/">Gumroad</a>. One-time purchases; digital products are non-refundable.</p>
+</footer></div></body></html>
